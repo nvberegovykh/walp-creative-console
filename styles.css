@@ -26,3 +26,5 @@
 .collection-item:hover .collection-action b{transform:translate(3px,-2px)}
 @media(max-width:900px){.collection{padding-top:88px;padding-bottom:78px}.collection-links{gap:20px}.collection-item strong{font-size:19px}}
 @media(max-width:620px){.collection{padding-top:72px;padding-bottom:58px}.collection-heading{grid-template-columns:1fr;gap:17px;margin-bottom:31px}.collection-heading h2{font-size:42px}.collection-heading>p{font-size:12px}.collection-links{grid-template-columns:1fr;gap:24px}.collection-item{min-height:155px}.collection-code{margin-bottom:15px}.collection-item strong{font-size:22px}}
+
+.energy-proposal{display:block;border-top:1px solid #bdb9b1;border-bottom:1px solid #bdb9b1;padding:18px 0;margin:20px 0;font:11px 'DM Mono',monospace;color:#3e655c;text-decoration:none}
